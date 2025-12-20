@@ -27,3 +27,7 @@ npm run start -- https://newsclip.com/entertainment/
 
 ## License
 MIT
+
+## Changelog
+
+- 2025-12-20T21:27:47.494Z: Add small notes file and clarify usage.
