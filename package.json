@@ -1,0 +1,11 @@
+{
+  "name": "newsclip-headline-normalizer",
+  "version": "0.1.0",
+  "description": "Normalize headlines/strings (trim, collapse whitespace, safe slug).",
+  "main": "index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
